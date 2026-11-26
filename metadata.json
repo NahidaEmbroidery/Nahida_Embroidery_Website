@@ -1,0 +1,6 @@
+{
+  "name": "Nahida Embroidery",
+  "description": "Custom Embroidery. Crafted for Brands. International B2B custom embroidery and private label manufacturing partner for bulk business orders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
