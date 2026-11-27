@@ -35,7 +35,7 @@ Open **http://localhost:3000** in your browser.
 
 Copy `.env.example` to `.env` to configure optional contact overrides or SMTP email dispatch for `/api/inquiries`:
 
-- `VITE_WHATSAPP_NUMBER` — WhatsApp Business number digits (e.g. `917065481575`)
+- `VITE_WHATSAPP_NUMBER` — WhatsApp Business number digits (e.g. `917xxxxxxxx5`)
 - `VITE_CONTACT_EMAIL` — Primary B2B business email
 - `VITE_BUSINESS_LOCATION` — Atelier address or markets note
 - `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `INQUIRY_TO_EMAIL` — Optional outbound email notification settings
