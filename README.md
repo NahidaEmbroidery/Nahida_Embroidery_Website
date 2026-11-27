@@ -4,7 +4,6 @@ International luxury B2B custom embroidery, private-label, and white-label bulk 
 
 ## Prerequisites (Windows 10 / 11)
 
-- **Python 3.9+** (only required to run `export_nahida_embroidery.py`)
 - **Node.js 20.19+ or 22+** (includes `npm`)
 
 ## Quick Start (Windows PowerShell)
